@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#efe3c8"/>
+<text x="32" y="42" font-family="Georgia,serif" font-size="24" fill="#4c3a20">ARA 991 · História Contrafactual — árvore da demo</text>
+<text x="32" y="68" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#7d6540">simulação rotulada: plausibilidade acumulada de cada futuro, premissas inventadas</text>
+<path d="M 70.0 282.2 C 110.0 282.2, 163.3 200.6, 203.3 200.6" fill="none" stroke="#8a6a42" stroke-width="6.6" opacity="0.75"/>
+<path d="M 203.3 200.6 C 243.3 200.6, 296.7 146.2, 336.7 146.2" fill="none" stroke="#8a6a42" stroke-width="4.9" opacity="0.75"/>
+<path d="M 336.7 146.2 C 376.7 146.2, 430.0 110.0, 470.0 110.0" fill="none" stroke="#8a6a42" stroke-width="3.4" opacity="0.75"/>
+<path d="M 336.7 146.2 C 376.7 146.2, 430.0 182.5, 470.0 182.5" fill="none" stroke="#8a6a42" stroke-width="2.4" opacity="0.75"/>
+<path d="M 203.3 200.6 C 243.3 200.6, 296.7 255.0, 336.7 255.0" fill="none" stroke="#8a6a42" stroke-width="3.8" opacity="0.75"/>
+<path d="M 336.7 255.0 C 376.7 255.0, 430.0 255.0, 470.0 255.0" fill="none" stroke="#8a6a42" stroke-width="2.3" opacity="0.75"/>
+<path d="M 70.0 282.2 C 110.0 282.2, 163.3 363.8, 203.3 363.8" fill="none" stroke="#8a6a42" stroke-width="5.5" opacity="0.75"/>
+<path d="M 203.3 363.8 C 243.3 363.8, 296.7 327.5, 336.7 327.5" fill="none" stroke="#8a6a42" stroke-width="3.5" opacity="0.75"/>
+<path d="M 336.7 327.5 C 376.7 327.5, 430.0 327.5, 470.0 327.5" fill="none" stroke="#8a6a42" stroke-width="2.5" opacity="0.75"/>
+<path d="M 203.3 363.8 C 243.3 363.8, 296.7 400.0, 336.7 400.0" fill="none" stroke="#8a6a42" stroke-width="2.8" opacity="0.75"/>
+<circle cx="70.0" cy="282.2" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="82.0" y="286.2" font-family="monospace" font-size="12" fill="#4c3a20">divergencia</text>
+<circle cx="203.3" cy="200.6" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="215.3" y="204.6" font-family="monospace" font-size="12" fill="#4c3a20">bondes</text>
+<circle cx="336.7" cy="146.2" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="348.7" y="150.2" font-family="monospace" font-size="12" fill="#4c3a20">oficinas</text>
+<circle cx="470.0" cy="110.0" r="7" fill="#2e6f5e" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="482.0" y="114.0" font-family="monospace" font-size="12" fill="#4c3a20">Escola técnica de eletricidade abre as portas · 33,6%</text>
+<circle cx="470.0" cy="182.5" r="7" fill="#2e6f5e" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="482.0" y="186.5" font-family="monospace" font-size="12" fill="#4c3a20">Porto Claro exporta peças para a região · 19,6%</text>
+<circle cx="336.7" cy="255.0" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="348.7" y="259.0" font-family="monospace" font-size="12" fill="#4c3a20">tarifas</text>
+<circle cx="470.0" cy="255.0" r="7" fill="#2e6f5e" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="482.0" y="259.0" font-family="monospace" font-size="12" fill="#4c3a20">Linhas de cavalo voltam nos bairros · 18,0%</text>
+<circle cx="203.3" cy="363.8" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="215.3" y="367.8" font-family="monospace" font-size="12" fill="#4c3a20">cocheiros</text>
+<circle cx="336.7" cy="327.5" r="6" fill="#8a5a2b" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="348.7" y="331.5" font-family="monospace" font-size="12" fill="#4c3a20">greve</text>
+<circle cx="470.0" cy="327.5" r="7" fill="#2e6f5e" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="482.0" y="331.5" font-family="monospace" font-size="12" fill="#4c3a20">Acordo reaproveita cocheiros como condutores · 21,5%</text>
+<circle cx="336.7" cy="400.0" r="7" fill="#2e6f5e" stroke="#4c3a20" stroke-width="1.5"/>
+<text x="348.7" y="404.0" font-family="monospace" font-size="12" fill="#4c3a20">Compensação paga e transição pacífica · 26,0%</text>
+<text x="32" y="438" font-family="Georgia,serif" font-size="13" fill="#7d6540">Galhos grossos = cadeia mais plausível dentro do brinquedo; não é fato nem previsão.</text>
+</svg>

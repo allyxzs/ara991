@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#efe3c8"/>
+  <circle cx="196" cy="42" r="20" fill="#e8c96a"/>
+  <path d="M0 168 Q70 154 120 164 T240 158 V240 H0 Z" fill="#cdb380"/>
+  <path d="M104 240 L116 164 L124 164 L140 240 Z" fill="#b08d57"/>
+  <path d="M116 166 L34 122 L24 132 L110 178 Z" fill="#b08d57"/>
+  <path d="M124 166 L206 118 L218 130 L130 178 Z" fill="#b08d57"/>
+  <g>
+    <rect x="116" y="86" width="8" height="84" fill="#6b4a26"/>
+    <path d="M124 92 L196 92 L208 102 L196 112 L124 112 Z" fill="#8a5a2b" stroke="#5e3d18" stroke-width="2"/>
+    <path d="M116 118 L52 118 L40 128 L52 138 L116 138 Z" fill="#a9763f" stroke="#5e3d18" stroke-width="2"/>
+    <path d="M124 144 L182 144 L194 154 L182 164 L124 164 Z" fill="#7a4f24" stroke="#5e3d18" stroke-width="2"/>
+    <g font-family="Georgia,serif" font-size="14" fill="#fdf3dd">
+      <text x="134" y="107">e se…? →</text>
+      <text x="58" y="133">← ou então</text>
+      <text x="132" y="159">talvez →</text>
+    </g>
+  </g>
+  <g fill="#8fae6a" stroke="#7d6540" stroke-width="2">
+    <circle cx="36" cy="102" r="18"/><circle cx="210" cy="96" r="20"/>
+  </g>
+</svg>
